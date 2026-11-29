@@ -1,5 +1,7 @@
 # TAG Trouvatateur
 
+![Capture d'écran de l'application](Capture d'écran 2026-11-29 220721.png)
+
 Application desktop .NET Framework 3.5 pour la gestion et le traitement des fonctionnalités métier de l’environnement STECO.
 
 ## 📌 Description
