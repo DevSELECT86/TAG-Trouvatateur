@@ -27,5 +27,3 @@ Avant de lancer le projet, vérifier :
 - Visual Studio avec les workloads .NET Desktop
 - Accès aux dépendances internes (si applicables)
 - Droits d’accès aux ressources externes (BDD, partages réseau, etc.)
-
-1. Cloner le dépôt :
