@@ -1,6 +1,6 @@
 # TAG Trouvatateur
 
-![Capture d'écran de l'application](<Capture d'écran 2026-11-29 220721.png>)
+![Capture d'écran de l'application](<TrouvatateurPNG>)
 
 Application desktop .NET Framework 3.5 dans la recherche de fichiers en local.
 
